@@ -11,3 +11,4 @@
     - [Packages](Custom-Packages)
     - [Providers](Custom-Provider)
     - [Activities](Custom-Activity)
+- [License](License)
