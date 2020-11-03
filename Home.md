@@ -13,15 +13,15 @@ Configuration as code (CAC) is managing configuration resources in your source r
 Cac main features are:
 
 - Easy installation
-    - [How to install](doc/install.md)
+    - [How to install](Install)
 - Command Line Interface (CLI)
-    - [Plan](doc/cli-plan.md)
-    - [Apply](doc/cli-apply.md)
+    - [Plan](doc/Plan)
+    - [Apply](doc/Apply)
 - Yaml based
-    - [Input file](doc/yaml-file.md)
-    - [Expressions](doc/yaml-expressions.md)
-    - [Yaml parser](doc/yaml-parser.md)
+    - [Input file](Yaml-file)
+    - [Expressions](Yaml-Expressions)
+    - [Yaml parser](Yaml-Parser)
 - Customizable
-    - [Custom Packages](doc/custom-package.md)
-    - [Providers](doc/custom-provider.md)
-    - [Activities](doc/custom-activity.md)
+    - [Packages](Custom-Packages)
+    - [Providers](Custom-Provider)
+    - [Activities](Custom-Activity)
