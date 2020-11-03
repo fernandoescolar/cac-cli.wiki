@@ -1,0 +1,12 @@
+- [How to install](Install)
+- Command Line Interface (CLI)
+    - [Plan](doc/Plan)
+    - [Apply](doc/Apply)
+- Yaml
+    - [Input file](Yaml-file)
+    - [Expressions](Yaml-Expressions)
+    - [Yaml parser](Yaml-Parser)
+- Customization
+    - [Packages](Custom-Packages)
+    - [Providers](Custom-Provider)
+    - [Activities](Custom-Activity)
