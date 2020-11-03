@@ -1,5 +1,3 @@
-# Yaml Expressions
-
 Expressions can be used in many places where you need to specify a string, boolean, a list... The most common use of expressions is in conditions to determine whether a job or step should run.
 
 ```yaml
