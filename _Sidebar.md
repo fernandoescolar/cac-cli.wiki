@@ -1,3 +1,4 @@
+- Home (https://github.com/fernandoescolar/cac-cli/wiki)
 - [How to install](Install)
 - Command Line Interface (CLI)
     - [Plan](doc/Plan)
